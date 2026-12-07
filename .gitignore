@@ -1,0 +1,19 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local editor and IDE settings
+.idea/
+.vscode/
+
+# Jekyll and other local static-site build output
+/_site/
+/.jekyll-cache/
+/.sass-cache/
+
+# Local logs and temporary files
+*.log
+*.tmp
+*.swp
+*.swo
