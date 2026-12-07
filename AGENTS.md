@@ -7,6 +7,7 @@ This repository is a public professional portfolio. Treat every tracked file, as
 - Work only with materials explicitly supplied for this public portfolio. Do not access or inspect private repositories.
 - Do not add personal phone numbers, email addresses, home addresses, family information, or sensitive personal or account identifiers.
 - Do not add private repository URLs, proprietary code, original professional documents, or confidential employer information.
+- For any owner-approved commit, use a privacy-protected GitHub noreply author and committer identity; never expose a personal email in new commit metadata.
 - Review HTML, CSS, JavaScript, images, comments, metadata, and generated files for unintended disclosures before proposing publication.
 - Keep external contact links inactive or omit them until the owner supplies and confirms the exact public URL.
 

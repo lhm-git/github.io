@@ -98,6 +98,7 @@ h2 em { color: var(--blue-deep); }
 .project-main p { margin: 0; color: #526174; font-size: 13px; line-height: 1.7; }
 .project-main .project-status { margin-bottom: 10px; color: #2866a1; font-size: 10px; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; }
 .project-main .project-boundary { margin-top: 10px; color: #697789; font-size: 11px; }
+.project-main .project-closing { margin-top: 8px; color: #526174; font-size: 12px; }
 .case-section { background: #0d1a2a; }
 .case-heading { max-width: 700px; margin-bottom: 42px; }
 .case-heading h2 { margin-bottom: 18px; }
@@ -118,7 +119,7 @@ h2 em { color: var(--blue-deep); }
 .contact-inner { max-width: 760px; }
 .contact-section h2 { margin-bottom: 18px; font-size: clamp(44px,6vw,70px); }
 .contact-section > .container > p:not(.eyebrow) { max-width: 480px; margin: 0 auto 12px; color: #b2bfcd; font-size: 14px; }
-.contact-section .contact-channel { display: inline-flex; align-items: center; margin: 15px auto 7px !important; padding: 10px 16px; border: 1px solid rgba(220,233,247,.35); color: #e5effa !important; font-size: 12px !important; letter-spacing: .06em; }
+.contact-section .contact-channel { display: block; margin: 15px auto 7px !important; color: #e5effa !important; font-size: 13px !important; font-weight: 600; letter-spacing: .02em; }
 .contact-section .contact-location { color: #8196aa !important; font-size: 11px !important; }
 .site-footer { background: #07101b; }
 .footer-inner { display: flex; min-height: 76px; align-items: center; justify-content: space-between; gap: 20px; color: #8e9cad; font-size: 10px; }
@@ -179,4 +180,37 @@ h2 em { color: var(--blue-deep); }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
+}
+
+@media print {
+  @page { margin: 0.6in; }
+  html { scroll-behavior: auto; scroll-padding-top: 0; color-scheme: light; }
+  body { background: #fff; color: #172334; font-size: 10pt; line-height: 1.45; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .site-header, .skip-link, .menu-toggle, .hero-actions, .hero-bottom, .signal-grid, .footer-inner > a { display: none !important; }
+  .hero::before { display: none; }
+  .section, .hero, .contact-section { min-height: 0; padding: 20pt 0; overflow: visible; background: #fff !important; color: #172334 !important; }
+  .hero-grid, .split-layout, .credential-layout { gap: 1rem; }
+  .section-heading { margin-bottom: 18pt; }
+  h1, h2, h3, .hero-intro, .hero-role, .hero-summary, .aside-foot, .case-card h3 { color: #172334 !important; }
+  h1 span, h2 em { color: #244d70 !important; }
+  .eyebrow, .heading-note, .prose, .prose .lead, .hero-aside p, .impact-card > p:last-of-type, .project-main p, .case-card > p:last-child, .case-heading > p:last-child, .contact-section > .container > p:not(.eyebrow) { color: #34465a !important; }
+  .hero-aside, .impact-card, .case-card { background: #fff !important; color: #172334 !important; border-color: #9aa6b3; }
+  .hero-aside { min-height: 0; padding: 14pt; }
+  .credential-lockup { margin: 14pt 0 6pt; }
+  .aside-rule { margin: 12pt 0; }
+  .impact-card .impact-value, .impact-card h3, .project-main h3, .case-card h3, .credentials-list li { color: #172334 !important; }
+  .impact-value small, .impact-value span { color: #244d70 !important; }
+  .impact-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8pt; }
+  .impact-card { min-height: 0; padding: 12pt; }
+  .impact-card .impact-value { margin-top: 12pt; font-size: 25pt; }
+  .project-row, .case-card, .impact-card, .credentials-list li { break-inside: avoid; page-break-inside: avoid; }
+  .project-row { grid-template-columns: 110px 1fr; gap: 10pt; padding: 14pt 0; }
+  .project-id, .project-main .project-status, .case-kicker, .card-index { color: #244d70 !important; }
+  .case-heading { margin-bottom: 18pt; }
+  .case-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8pt; }
+  .case-card { padding: 12pt; }
+  .credentials-section, .projects-section, .impact-section, .case-section, .site-footer { background: #fff !important; color: #172334 !important; }
+  .contact-section .contact-channel { color: #172334 !important; }
+  .footer-inner { min-height: 0; color: #34465a; }
+  a { color: #244d70; text-decoration: none; }
 }

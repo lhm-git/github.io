@@ -1,4 +1,4 @@
-# Professional portfolio — v1.0 content candidate
+# Professional portfolio — approved content
 
 ## Hero
 Lorenzo Hernandez Martinez
@@ -7,7 +7,7 @@ IT Director | Principal Network & Infrastructure Architect | Automation & AI Eng
 
 CCIE Enterprise Infrastructure #60069
 
-Technology leadership, resilient infrastructure, and hands-on engineering innovation.
+Turning complex technology challenges into resilient systems, measurable business outcomes, and engineering innovation.
 
 ## About
 I combine strategic technology leadership with hands-on infrastructure engineering. My experience spans enterprise networking, data center modernization, network security, hybrid cloud connectivity, automation, and IT service delivery. I have built technical teams from the ground up and led 17 professionals across the United States and Ecuador.
@@ -16,13 +16,13 @@ Today, my independent research and development focuses on network observability,
 
 ## Business impact
 - **17 professionals:** Led an international IT, network, security, and operations organization.
-- **99% / 98%:** Achieved first-response compliance within one hour and ticket resolution within four hours, respectively.
+- **99% / 98%:** 99% first-response compliance within one hour; 98% ticket resolution within four hours.
 - **100 Gbps:** Site capacity delivered through production VXLAN/EVPN data center modernization.
 - **5 minutes:** Reduced network incident evidence gathering from 30–60 minutes using Python-based diagnostics.
 - **$30,940 annually:** Reduced colocation expenses through infrastructure and vendor optimization.
 - **$18,796:** Saved through bundled network and security equipment procurement.
 
-## Independent engineering projects
+## Independent research and engineering initiatives
 
 ### Quick Net Analyzer (QNA)
 Independent R&D | Core diagnostics implemented; AI-assisted capabilities in development
@@ -37,7 +37,7 @@ A governed multi-role AI-assisted software engineering methodology connecting ar
 ### NT-Family
 Independent R&D | Ongoing development
 
-A distributed software ecosystem for real-time financial market data collection, processing, and analytics. Engineering work includes Python services, API integration, streaming data, containerized deployments, Linux infrastructure, application observability, data integrity, and performance optimization. Proxmox and Docker support its infrastructure. This is an independent engineering initiative, not a commercial product or an investment performance claim.
+A distributed software ecosystem for real-time financial market data collection, processing, and analytics. Engineering work includes Python services, API integration, streaming data, containerized deployments, Linux infrastructure, application observability, data integrity, and performance optimization. Proxmox and Docker support its infrastructure. This is an independent engineering initiative, not a commercial product or an investment performance claim. Independent research and development focused on distributed systems, infrastructure architecture, and real-time data engineering.
 
 ## Selected engineering case studies
 
@@ -61,7 +61,7 @@ Production automation | Python
 
 Developed diagnostic workflows that consolidated device health, routing data, and event logs into structured, time-correlated reports. Reduced incident evidence-gathering time from 30–60 minutes to five minutes. Also developed API-based infrastructure monitoring for health assessment, state-change detection, and recovery notifications.
 
-### Live data center relocation
+### Live data center relocations
 Production delivery | Migration and operational continuity
 
 Coordinated two live data center relocations involving approximately 300 physical devices, carrier coordination, routing upgrades, and phased cutovers. Preserved real-time communications and restored operations at one relocated site within 24 hours.
@@ -80,7 +80,7 @@ Built a five-person IT and infrastructure team from a single-person operation, l
 - Bachelor of Science in Electronic Engineering
 
 ## Contact
-Let's connect on LinkedIn.
+Connect on LinkedIn.
 
 Based in Miami, Florida | Open to remote technology leadership, infrastructure architecture, and engineering opportunities.
 
