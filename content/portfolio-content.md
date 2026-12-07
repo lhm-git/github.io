@@ -1,0 +1,86 @@
+# Professional portfolio — v1.0 content candidate
+
+## Hero
+Lorenzo Hernandez Martinez
+
+IT Director | Principal Network & Infrastructure Architect | Automation & AI Engineering
+
+CCIE Enterprise Infrastructure #60069
+
+Technology leadership, resilient infrastructure, and hands-on engineering innovation.
+
+## About
+I combine strategic technology leadership with hands-on infrastructure engineering. My experience spans enterprise networking, data center modernization, network security, hybrid cloud connectivity, automation, and IT service delivery. I have built technical teams from the ground up and led 17 professionals across the United States and Ecuador.
+
+Today, my independent research and development focuses on network observability, distributed applications, and governed AI-assisted engineering. My approach emphasizes practical execution, security, reliability, measurable business outcomes, and accountable technical decisions.
+
+## Business impact
+- **17 professionals:** Led an international IT, network, security, and operations organization.
+- **99% / 98%:** Achieved first-response compliance within one hour and ticket resolution within four hours, respectively.
+- **100 Gbps:** Site capacity delivered through production VXLAN/EVPN data center modernization.
+- **5 minutes:** Reduced network incident evidence gathering from 30–60 minutes using Python-based diagnostics.
+- **$30,940 annually:** Reduced colocation expenses through infrastructure and vendor optimization.
+- **$18,796:** Saved through bundled network and security equipment procurement.
+
+## Independent engineering projects
+
+### Quick Net Analyzer (QNA)
+Independent R&D | Core diagnostics implemented; AI-assisted capabilities in development
+
+A Python-based network observability and diagnostics platform that collects, normalizes, and correlates routing, interface, device-health, and event-log data. Structured reports and incident timelines support network health assessment and troubleshooting. The ongoing AI integration uses Model Context Protocol (MCP) to expose controlled, read-only diagnostic capabilities with authorization, command restrictions, isolated execution, and credential safeguards.
+
+### AI Engineering Exchange
+Independent R&D | Methodology implemented and evolving
+
+A governed multi-role AI-assisted software engineering methodology connecting architecture, technical direction, and implementation through structured task handoffs, shared artifacts, version control, automated testing, evidence-based validation, and human oversight. Its goal is to improve engineering continuity, accountability, and resource efficiency while preserving human decision authority.
+
+### NT-Family
+Independent R&D | Ongoing development
+
+A distributed software ecosystem for real-time financial market data collection, processing, and analytics. Engineering work includes Python services, API integration, streaming data, containerized deployments, Linux infrastructure, application observability, data integrity, and performance optimization. Proxmox and Docker support its infrastructure. This is an independent engineering initiative, not a commercial product or an investment performance claim.
+
+## Selected engineering case studies
+
+### Data center modernization
+Production architecture | VXLAN/EVPN
+
+Modernized two production data centers with Cisco Nexus spine-and-leaf architecture, network segmentation, integrated security inspection, and Python-assisted migration workflows. Delivered 100 Gbps site capacity and improved the foundation for scalable infrastructure. Representative virtual staging supported architectural and implementation validation.
+
+### Internet edge modernization
+Production architecture | BGP and IOS XR
+
+Modernized a three-site Internet edge, replacing legacy routing platforms while preserving ISP multihoming and BGP connectivity. Used virtual staging to validate configurations and migration procedures. Completed the modernization with zero unplanned downtime.
+
+### Multi-site anycast DNS
+Production architecture | BGP and FRRouting
+
+Established a multi-site anycast DNS architecture supporting local resolution and cross-site failover. Combined routing policy with distributed DNS services to improve infrastructure resilience.
+
+### Network diagnostics and observability
+Production automation | Python
+
+Developed diagnostic workflows that consolidated device health, routing data, and event logs into structured, time-correlated reports. Reduced incident evidence-gathering time from 30–60 minutes to five minutes. Also developed API-based infrastructure monitoring for health assessment, state-change detection, and recovery notifications.
+
+### Live data center relocation
+Production delivery | Migration and operational continuity
+
+Coordinated two live data center relocations involving approximately 300 physical devices, carrier coordination, routing upgrades, and phased cutovers. Preserved real-time communications and restored operations at one relocated site within 24 hours.
+
+### Building teams and operational excellence
+Technology leadership | IT service management
+
+Built a five-person IT and infrastructure team from a single-person operation, later leading 17 professionals internationally. Established service management metrics, SLA controls, structured workflows, mentoring, and knowledge transfer. Oversaw infrastructure readiness, security, vendor relationships, and departmental disaster recovery within a broader business continuity program.
+
+## Professional credentials
+- Cisco CCIE Enterprise Infrastructure #60069
+- Cisco CCNP Enterprise and CCNP Security
+- AWS Certified Cloud Practitioner
+- AWS Certified Advanced Networking – Specialty (previously held; expired 2025)
+- Microsoft MCSE Cloud Platform and Infrastructure; MCSE Server Infrastructure; MCSA Windows Server 2012
+- Bachelor of Science in Electronic Engineering
+
+## Contact
+Let's connect on LinkedIn.
+
+Based in Miami, Florida | Open to remote technology leadership, infrastructure architecture, and engineering opportunities.
+
