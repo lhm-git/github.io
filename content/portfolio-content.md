@@ -14,6 +14,17 @@ I combine strategic technology leadership with hands-on infrastructure engineeri
 
 Today, my independent research and development focuses on network observability, distributed applications, and governed AI-assisted engineering. My approach emphasizes practical execution, security, reliability, measurable business outcomes, and accountable technical decisions.
 
+## Technical expertise
+
+This capability profile spans enterprise production experience and independent R&D. Production achievements and independent projects are distinguished in their respective sections.
+
+- **Network Architecture:** Cisco Nexus, ASR, VXLAN/EVPN, BGP, MP-BGP, OSPF, IS-IS, MPLS, NDFC.
+- **Cloud & Virtualization:** AWS, Azure and Google Cloud connectivity, VMware, Hyper-V, Proxmox.
+- **Security & Resilience:** Firepower, FortiGate, SASE, MFA, VPN, segmentation, disaster recovery.
+- **Automation & AI Engineering:** Python, REST APIs, MCP, LLM integration, governed AI-assisted software engineering.
+- **Systems & Infrastructure:** Linux, Docker, Active Directory, Microsoft 365, DNS, distributed applications.
+- **Technology Leadership:** Team development, ITSM, SLA management, budgeting, vendor management.
+
 ## Business impact
 - **17 professionals:** Led an international IT, network, security, and operations organization.
 - **99% / 98%:** 99% first-response compliance within one hour; 98% ticket resolution within four hours.
@@ -37,7 +48,7 @@ A governed multi-role AI-assisted software engineering methodology connecting ar
 ### NT-Family
 Independent R&D | Ongoing development
 
-A distributed software ecosystem for real-time financial market data collection, processing, and analytics. Engineering work includes Python services, API integration, streaming data, containerized deployments, Linux infrastructure, application observability, data integrity, and performance optimization. Proxmox and Docker support its infrastructure. This is an independent engineering initiative, not a commercial product or an investment performance claim. Independent research and development focused on distributed systems, infrastructure architecture, and real-time data engineering.
+A distributed software ecosystem for real-time financial market data collection, processing, and analytics. Engineering work includes Python services, API integration, streaming data, containerized deployments, Linux infrastructure, application observability, data integrity, and performance optimization. Proxmox and Docker support its infrastructure. Independent, non-commercial research and development focused on distributed systems, infrastructure architecture, and real-time data engineering.
 
 ## Selected engineering case studies
 
@@ -80,7 +91,7 @@ Built a five-person IT and infrastructure team from a single-person operation, l
 - Bachelor of Science in Electronic Engineering
 
 ## Contact
-Connect on LinkedIn.
+[Connect on LinkedIn](https://www.linkedin.com/in/lorenzo-hernandez-martinez/)
 
 Based in Miami, Florida | Open to remote technology leadership, infrastructure architecture, and engineering opportunities.
 
