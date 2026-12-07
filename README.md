@@ -12,6 +12,6 @@ python -m http.server 8000
 
 Then visit <http://localhost:8000>. The page has no build step or external runtime dependencies.
 
-## Content status
+## Content and privacy
 
-Only the supplied professional positioning and CCIE Enterprise Infrastructure #60069 credential are stated as facts. Project details, impact examples, case studies, and contact links remain explicit placeholders until approved.
+Portfolio content is based on the owner-approved material in `content/portfolio-content.md`. Review `AGENTS.md` before making public content or repository changes.
