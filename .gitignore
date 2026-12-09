@@ -17,3 +17,12 @@ Desktop.ini
 *.tmp
 *.swp
 *.swo
+
+# Local environment files and private key material
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
